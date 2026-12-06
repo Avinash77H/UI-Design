@@ -1,12 +1,12 @@
-import Button from "@/components/ui/Button/Button";
+import ServicePage from "./pages/ndh-service"
 
-function App() {
+export function App() {
   return (
     <>
-      <Button variant="sm" />
-      <p>Hello ji</p>
+      <ServicePage />
+
     </>
-  );
+  )
 }
 
-export default App;
+export default App
